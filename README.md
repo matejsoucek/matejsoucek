@@ -1,16 +1,25 @@
-## Hi there 👋
+# Matěj Souček
 
-<!--
-**matejsoucek/matejsoucek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Information Technology student at the Faculty of Information Technology, Brno University of Technology (FIT VUT). I like building complete applications – from the database and backend to the user interface. I'm looking for my first part-time or full-time role in a software team, starting February 2027.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[home-board](https://github.com/matejsoucek/home-board)** – Web app for managing a shared household: finances, shopping list, tasks and calendar. *Angular, .NET, PostgreSQL, Docker* · team project
+- **[ipk-l4-scanner](https://github.com/matejsoucek/ipk-l4-scanner)** – TCP/UDP port scanner with a hand-built TCP SYN scan over raw sockets, IPv4 and IPv6. *C#, .NET*
+- **[iis-tournament-system](https://github.com/matejsoucek/iis-tournament-system)** – Information system for a student club's knockout tournaments, with teams and player statistics. *PHP, Symfony, MariaDB, Docker* · team project
+- **[game-launcher](https://github.com/matejsoucek/game-launcher)** – Desktop game launcher with a layered architecture and unit tests. *C#, .NET MAUI, EF Core, SQLite* · team project
+- **[ims-gas-simulation](https://github.com/matejsoucek/ims-gas-simulation)** – Simulation model of natural gas supply in the Czech Republic, based on a Petri net. *C++, SIMLIB*
+- **[ifj25-compiler-c](https://github.com/matejsoucek/ifj25-compiler-c)** – Compiler for an imperative language; I worked on the code generator. *C* · team project
+
+## Tech stack
+
+**Languages:** C#, TypeScript, C, C++, Python, PHP, SQL  
+**Tools:** .NET / EF Core, Angular, Symfony, Docker, Git, Linux
+
+## Languages
+
+Czech (native) · English (B2) · German (B1)
+
+## Contact
+
+📧 matej.soucek1@gmail.com · 📍 Brno, Czech Republic
