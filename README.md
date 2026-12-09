@@ -13,8 +13,21 @@ Third-year Information Technology student at the Faculty of Information Technolo
 
 ## Tech stack
 
-**Languages:** C#, TypeScript, C, C++, Python, PHP, SQL  
-**Tools:** .NET / EF Core, Angular, Symfony, Docker, Git, Linux
+**Main**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,angular" alt="C#, .NET, TypeScript, Angular" />
+
+**Also worked with**
+
+<img src="https://skillicons.dev/icons?i=c,cpp,py,php,symfony,html,css" alt="C, C++, Python, PHP, Symfony, HTML, CSS" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite" alt="PostgreSQL, SQLite" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode" alt="Docker, Git, GitHub, Linux, VS Code" />
 
 ## Languages
 
